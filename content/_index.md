@@ -8,7 +8,7 @@ tagline = "a writing application for long-form work"
 hero_title = "Write the book. Format it later."
 hero_lede = "One project holds the lot: your book, or several, the chapters and scenes under them, and the notes and research beside them. Every piece of writing carries a summary of itself, and all of it is saved as text files you can open with anything."
 hero_shot_alt = "The binder tree on the left, a scene’s prose and its synopsis side by side in the editor."
-export_shot_alt = "The export window, with a live preview of the compiled manuscript."
+export_shot_alt = "The export window: what to export on the left, the format, the style and the destination on the right."
 cta_note = "Free software, GPLv3 · Linux, Windows and macOS · current build:"
 name_note = "Skribisto means “Writer” in Esperanto."
 

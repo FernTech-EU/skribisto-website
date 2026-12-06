@@ -135,7 +135,7 @@ What a scene said last Tuesday, read out of the backups you already have and out
 
 Skribisto is not a word processor and does not try to be. What it does is hand the book over already laid out the way the people receiving it expect.
 
-{{<shot name="export-preview" alt="The export window, with a live preview of the compiled manuscript." />}}
+{{<shot name="export-preview" alt="The export window: what to export on the left, the format, the style and the destination on the right." />}}
 
 <ul class="points">
 {% <point> %}

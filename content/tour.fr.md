@@ -135,7 +135,7 @@ Ce qu’une scène disait mardi dernier, lu dans les sauvegardes que vous avez d
 
 Skribisto n’est pas un traitement de texte et n’essaie pas de l’être. Ce qu’il fait, c’est remettre le livre déjà mis en forme comme l’attendent ceux à qui vous l’envoyez.
 
-{{<shot name="export-preview" alt="La fenêtre d’export, avec un aperçu en direct du manuscrit compilé." />}}
+{{<shot name="export-preview" alt="La fenêtre d’export : ce qu’il faut exporter à gauche, le format, le style et la destination à droite." />}}
 
 <ul class="points">
 {% <point> %}

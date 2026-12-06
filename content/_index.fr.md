@@ -8,7 +8,7 @@ tagline = "un logiciel d’écriture pour les textes longs"
 hero_title = "Écrivez le livre. La mise en forme viendra après."
 hero_lede = "Un projet contient tout : votre livre, ou plusieurs, les chapitres et les scènes en dessous, et les notes et la documentation à côté. Chaque texte porte son propre résumé, et tout est enregistré dans des fichiers texte que vous pouvez ouvrir avec n’importe quoi."
 hero_shot_alt = "Le classeur à gauche, le texte d’une scène et son synopsis côte à côte dans l’éditeur."
-export_shot_alt = "La fenêtre d’export, avec un aperçu en direct du manuscrit compilé."
+export_shot_alt = "La fenêtre d’export : ce qu’il faut exporter à gauche, le format, le style et la destination à droite."
 cta_note = "Logiciel libre, GPLv3 · Linux, Windows et macOS · version en cours :"
 name_note = "Skribisto veut dire « Écrivain » en espéranto."
 
