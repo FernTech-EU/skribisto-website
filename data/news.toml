@@ -6,6 +6,19 @@
 # written ahead of its release can never render as if it had shipped.
 
 [[entries]]
+version = "3.7.1"
+date = "2026-12-23"
+type = "stable"
+released = true
+prerelease = false
+items = [
+  "On Windows, when the version history of a project kept as a folder cannot be read, it is now copied to your backups before the project is saved, as on other systems. Until now that copy failed there",
+  "A link to a file made on a Mac or a Linux computer is no longer changed when the project is saved on Windows, nor a link to a network share or another drive of a Windows computer when it is saved elsewhere. The link was lost for the computer it was made on too",
+  "A project kept as a folder and shared between Windows and another system no longer has all its lists written again each time the other computer saves it. The first save with this version on Windows writes them once. If you share a project between two Windows computers, update both",
+  "On Windows, replacing a project kept as a folder, or bringing two versions of it together, now stops when another program puts something in its way meanwhile, as on other systems",
+]
+
+[[entries]]
 version = "3.7.0"
 date = "2026-12-22"
 type = "stable"
@@ -831,7 +844,7 @@ items = [
 version = "1.9.29"
 date = "2021-08-13"
 type = "stable"
-released = true
+released = false
 prerelease = false
 items = [
   "Scrolling: Fix text scrolling",
